@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Online Flower Delivery</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="static/img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="static/lib/animate/animate.min.css" rel="stylesheet">
+    <link href="static/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="static/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Topbar Start -->
+    <div class="container-fluid">
+
+        <div class="row align-items-center bg-light py-3 px-xl-5 d-none d-lg-flex">
+            <div class="col-lg-4">
+                <a href="" class="text-decoration-none">
+                    <img src="static/img/logo.jpg" class="col-lg-10">
+                </a>
+            </div>
+            <div class="col-lg-4 col-6 text-left">
+
+            </div>
+            <div class="col-lg-4 col-6 text-right">
+                <p class="m-0">Customer Service</p>
+                <h5 class="m-0">+91 9300435011</h5>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-dark mb-30">
+        <div class="row px-xl-5">
+            <div class="col-lg-9">
+                <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3 py-lg-0 px-0">
+                    <a href="" class="text-decoration-none d-block d-lg-none">
+                        <span class="h1 text-uppercase text-dark bg-light px-2">Online</span>
+                        <span class="h1 text-uppercase text-light bg-primary px-2 ml-n1">Flower</span>
+                    </a>
+                    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+                        <div class="navbar-nav mr-auto py-0">
+                            <a href="/Ad_Flower" class="nav-item nav-link active">Flower</a>
+                            <a href="/Ad_Order" class="nav-item nav-link">Orders</a>
+                            <a href="/Ad_ChangePwd" class="nav-item nav-link">Change Password</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="col-lg-3 text-right" style="margin-top:10px">
+                <a href="/" class="nav-item nav-link active">Logout</a>
+            </div>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Breadcrumb Start -->
+    <div class="container-fluid">
+        <div class="row px-xl-5">
+            <div class="col-12">
+                <nav class="breadcrumb bg-light mb-30">
+                    <a class="breadcrumb-item text-dark">Admin</a>
+                    <span class="breadcrumb-item active">Flower</span>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb End -->
+
+
+    <!-- Contact Start -->
+    <div class="container-fluid">
+        <h2 class="section-title position-relative text-uppercase mx-xl-5 mb-4"><span class="bg-secondary pr-3">Add
+                Flower Details</span></h2>
+        <div class="row px-xl-5">
+            <div class="col-lg-7 mb-5">
+                <div class="contact-form bg-light p-30">
+                    <div id="success"></div>
+                    <form method="post" action="/Ad_Flower_post" enctype="multipart/form-data">
+                        <div class="control-group">
+                            <input type="text" class="form-control" name="code" value="{{code}}" readonly />
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <input type="text" class="form-control" name="fname" placeholder="Flower Name (Title)"
+                                required="required" data-validation-required-message="Please Enter Flower Name" />
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <select class="form-control" name="category" required="required">
+                                <option>--Select Occasion--</option>
+                                <option>Anniversary</option>
+                                <option>Birthday</option>
+                                <option>Christmas</option>
+                                <option>Valentine</option>
+                                <option>Other</option>
+                            </select>
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <select class="form-control" name="flower" required="required">
+                                <option>--Select Flower--</option>
+                                <option>Rose</option>
+                                <option>Lilie</option>
+                                <option>Sunflower</option>
+                                <option>Jasmine</option>
+                                <option>Mixed</option>
+                            </select>
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <input type="text" class="form-control" name="mrp" placeholder="MRP(Rs.)"
+                                required="required" data-validation-required-message="Please Enter MRP" />
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <input type="text" class="form-control" name="price" placeholder="Selling Price"
+                                required="required" data-validation-required-message="Please Enter Price" />
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <input type="text" class="form-control" name="discount" placeholder="Discount (in %)"
+                                required="required" data-validation-required-message="Please Enter Discount" />
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <textarea class="form-control" rows="4" name="detail" placeholder="Flower Details"
+                                required="required"
+                                data-validation-required-message="Please Enter Flower Details"></textarea>
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div class="control-group">
+                            <input type="file" class="form-control" name="file" placeholder="Choose File"
+                                required="required" data-validation-required-message="Choose Flower Pic" />
+                            <p class="help-block text-danger"></p>
+                        </div>
+                        <div>
+                            <input class="btn btn-primary py-2 px-4" value="Add Flower" type="submit" name="submit"
+                                id="sendMessageButton">
+                        </div>
+                        <div>
+                            <br><span style="color:green">{{ msg }}</span><span style="color:red">{{ err }}</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    <!--<div class="container-fluid bg-dark text-secondary mt-5 pt-5">
+        <div class="row border-top mx-xl-5 py-4" style="border-color: rgba(256, 256, 256, .1) !important;">
+            <div class="col-md-6 px-xl-0">
+                <p class="mb-md-0 text-center text-md-left text-secondary">
+                    &copy; <a class="text-primary" href="#">Online Flower</a>. All Rights Reserved. Designed
+                    by <a class="text-primary" href="https://anroidtech.com/">Optimus Infotech</a>
+                </p>
+            </div>
+        </div>
+    </div>-->
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="static/lib/easing/easing.min.js"></script>
+
+
+
+    <!-- Template Javascript -->
+    <script src="static/js/main.js"></script>
+</body>
+
+</html>
